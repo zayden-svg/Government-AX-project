@@ -1,0 +1,3 @@
+이비즈포유 항목 칸: asp_id, bid_expire_dt, bid_sub_typecd, bid_typecd, org_nm, reg_dt, rfq_no, ttl
+[OK] 이비즈포유: 현재 공고 360건 중 IT 관련 44건
+[OK] 대학 홈페이지 수집: 학교 388곳 중 성공 213곳 · IT 관련 1319건 (결과 108 · 계약공개 361 · 업체명 360 · 예산/금액 640 · 종료일 505)
