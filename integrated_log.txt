@@ -1,0 +1,54 @@
+[지역표] 수요기관 코드 69,830곳
+계약 002150153 NetFUNNEL v3.0: 73건
+계약 002460509 NetFUNNEL v3.0: 48건
+계약 R26TA01343941 NetFUNNEL v4.0: 20건
+계약 R26TA01375633 API NetFUNNEL v4.0: 2건
+계약 002460506 MBUSTER v2.0: 17건
+계약 002461613 xQueue v1.0: 1건
+계약 002461139 DynaPath 3.1: 13건
+계약 R25TA00251499 에버세이프 웹 보안솔루션 V4.2.1: 3건
+계약 R25TA00145277 에버세이프 v2.0: 2건
+계약 002161010 에버세이프 v2.0: 2건
+계약 R25TA00466390 BotfenderAI V2.0: 6건
+계약 002162591 MESIM APIG v1.5: 17건
+계약 002462107 MESIM APIG v1.5: 22건
+계약 002261452 i-ONE API Gateway v1.2: 41건
+계약 R25TA01041570 Megaapim V1.0: 0건
+제품명 에스티씨랩: 153건
+제품명 NetFUNNEL: 139건
+제품명 xQueue: 1건
+제품명 DynaPath: 13건
+제품명 에버세이프: 12건
+추가 계약 R26TA01446796: 4건
+추가 계약 R26TA02019117: 2건
+[feed] competitor.csv: 29건
+[feed] solution.csv: 3,258건
+[feed] univ.csv: 12,818건
+[feed] active.csv: 36,436건
+[feed] new7.csv: 2,338건
+[feed] 통합 내역 162,488건 → 9개 묶음
+[feed] region.csv·agency.csv: 66,025곳
+계약 002150153 NetFUNNEL v3.0: 73건
+계약 002460509 NetFUNNEL v3.0: 48건
+계약 R26TA01343941 NetFUNNEL v4.0: 20건
+계약 R26TA01375633 API NetFUNNEL v4.0: 2건
+계약 002460506 MBUSTER v2.0: 17건
+계약 002461613 xQueue v1.0: 1건
+계약 002461139 DynaPath 3.1: 13건
+계약 R25TA00251499 에버세이프 웹 보안솔루션 V4.2.1: 3건
+계약 R25TA00145277 에버세이프 v2.0: 2건
+계약 002161010 에버세이프 v2.0: 2건
+계약 R25TA00466390 BotfenderAI V2.0: 6건
+계약 002162591 MESIM APIG v1.5: 17건
+계약 002462107 MESIM APIG v1.5: 22건
+계약 002261452 i-ONE API Gateway v1.2: 41건
+계약 R25TA01041570 Megaapim V1.0: 0건
+제품명 에스티씨랩: 153건
+제품명 NetFUNNEL: 139건
+제품명 xQueue: 1건
+제품명 DynaPath: 13건
+제품명 에버세이프: 12건
+추가 계약 R26TA01446796: 4건
+추가 계약 R26TA02019117: 2건
+[feed] own_dlvr.csv: 158건
+[OK] 통합 엑셀: 37.3MB · {"rows": 162488, "by_source": {"계약": 146388, "낙찰": 12643, "대학 홈페이지": 3196, "쇼핑몰 납품": 261}, "companies": 23686, "univ_rows": 12818, "univ_private": 5305, "competitor_rows": 24, "solution_rows": 3258}
